@@ -1,0 +1,7 @@
+{
+  "name": "git-asist",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix gitpusher-pro run dev"
+  }
+}
